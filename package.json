@@ -1,0 +1,64 @@
+{
+  "name": "arcpay",
+  "version": "1.0.0",
+  "description": "UPI-style stablecoin payment application on Arc Network Testnet",
+  "main": "contracts/ArcPay.sol",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.ts --network arcTestnet",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "node": "hardhat node --fork https://rpc.testnet.arc.network",
+    "node:local": "hardhat node",
+    "clean": "hardhat clean",
+    "verify": "hardhat verify",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "arc-network",
+    "web3",
+    "dapp",
+    "payment",
+    "stablecoin",
+    "usdc",
+    "ethereum",
+    "solidity",
+    "hardhat",
+    "next.js"
+  ],
+  "author": "ArcPay Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@typechain/ethers-v6": "^11.1.0",
+    "@types/node": "^20.10.0",
+    "chai": "^4.3.10",
+    "dotenv": "^16.3.1",
+    "eslint": "^8.55.0",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.19.4",
+    "prettier": "^3.1.1",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/arcpay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/arcpay/issues"
+  },
+  "homepage": "https://github.com/yourusername/arcpay#readme"
+}
